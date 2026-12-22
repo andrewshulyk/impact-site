@@ -12,7 +12,7 @@
   --impact-white:#F8F9F9;
   --impact-grey:#BCC2C7;
   --impact-bg:#E6E8EA;
-  --impact-style-version:4; /* позначка, що файл підключено */
+  --impact-style-version:5; /* позначка, що файл підключено */
 }
 
 /* Правила дизайну додаємо нижче, лише затверджені Андрієм. */
@@ -115,4 +115,4 @@ body:has(.product-card--main) .footer{padding-bottom:76px}
 @media(max-width:700px){.ribbon-banner__text::before{font-size:15px}}
 
 /* кружечок із кількістю на кошику: у колір смуги вгорі (компʼютер і телефон) */
-.basket__items,.header__count-badge.j-mini-cart-quantity{background:#a62c37!important;color:#fff!important}
+.basket__items,.header__count-badge.j-mini-cart-quantity{background:#a62c37!important;color:#fff!important;font-weight:800!important}
