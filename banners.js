@@ -1,8 +1,8 @@
 /* Банери на головній impact.ua, телефон: гортаються самі.
-   Числа для зміни: PAUZA (як часто), PEREKHID (як довго їде банер), у мілісекундах.
+   Числа для зміни, у мілісекундах: KOZHNI (раз на скільки міняється банер), PEREKHID (як довго він їде).
    Свайп пальцем лишається швидким. На інших сторінках файл нічого не робить. */
 (function () {
-  var PAUZA = 4000, PEREKHID = 1100, SVAIP = 350;
+  var KOZHNI = 4000, PEREKHID = 1100, SVAIP = 350;
   if (!/^\/(en\/?|ua\/?)?$/.test(location.pathname)) return;
   var sprob = 0, chekaj = setInterval(function () {
     var el = document.querySelector('.banners--3x .j-banner-adaptive'), s = el && el.swiper;
@@ -14,7 +14,7 @@
     plavno();
     s.on('touchStart', function () { temp(SVAIP, 'ease-out'); });
     s.on('transitionEnd', plavno);
-    s.params.autoplay.delay = PAUZA;
+    s.params.autoplay.delay = KOZHNI - PEREKHID;
     if (s.autoplay.running) { s.autoplay.stop(); s.autoplay.start(); }
   }, 300);
 })();
