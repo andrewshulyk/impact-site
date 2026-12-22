@@ -1,0 +1,18 @@
+/* Impact: стилі для impact.ua.
+   Сайт підвантажує цей файл на кожній сторінці. Зміни видно приблизно за 10 хвилин.
+   Щоб миттєво повернути старий вигляд, досить прибрати правила нижче. */
+
+@font-face{font-family:"Impact Kyr";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/ImpactKyr-Italic.woff2) format("woff2")}
+@font-face{font-family:"Impact Kyr";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/ImpactKyr-Regular.woff2) format("woff2")}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/Onest.woff2) format("woff2")}
+
+:root{
+  --impact-blue:#97ACC8;
+  --impact-black:#1C1D1F;
+  --impact-white:#F8F9F9;
+  --impact-grey:#BCC2C7;
+  --impact-bg:#E6E8EA;
+  --impact-style-version:1; /* позначка, що файл підключено */
+}
+
+/* Правила дизайну додаємо нижче, лише затверджені Андрієм. */
