@@ -12,7 +12,98 @@
   --impact-white:#F8F9F9;
   --impact-grey:#BCC2C7;
   --impact-bg:#E6E8EA;
-  --impact-style-version:1; /* позначка, що файл підключено */
+  --impact-style-version:2; /* позначка, що файл підключено */
 }
 
 /* Правила дизайну додаємо нижче, лише затверджені Андрієм. */
+
+/* ===== Вигляд сайту, версія 2 (22.12.2026). Щоб повернути старий вигляд, прибрати все нижче. ===== */
+
+/* --- картки, товар, меню --- */
+body,button,input,select,textarea,.btn{font-family:Onest,Arial,sans-serif!important}
+body{color:var(--impact-black)}
+a.link--pseudo,.text a,.frontInfo a,.about a{color:var(--impact-black)}
+.breadcrumbs,.breadcrumbs__link{color:#5b5f63}
+
+/* наліпки знижок: одна форма, без хвостиків */
+.productSticker-item,.product-sticker__item{background:var(--impact-black)!important;color:var(--impact-black)!important;border-radius:0!important;margin:0!important;font-weight:600}
+.productSticker-item::before,.productSticker-item::after,.product-sticker__item::before,.product-sticker__item::after{display:none!important}
+.productSticker-item.__discount,.product-sticker__item--discount{background:var(--impact-blue)!important}
+.productSticker-item.__discount .productSticker-content,.product-sticker__item--discount .product-sticker__content{color:var(--impact-black)!important}
+.product-sticker__separator{display:none}
+
+/* фото займає всю картку: пропорції 5:6, як у самих фото */
+.catalogCard-image{padding-bottom:120.4%}
+.catalogCard-img{width:100%;height:100%;object-fit:cover}
+.catalog-card__image .image{padding-bottom:120.4%}
+.catalog-card__image .image__src{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover}
+
+/* назва й ціна зліва */
+.catalogCard-title,.catalogCard-priceBox{text-align:left;justify-content:flex-start}
+.catalogCard-title a{color:var(--impact-black)}
+.catalogCard-price,.catalog-card__price{font-weight:700;color:var(--impact-black)}
+
+/* сторінка товару: кнопка на всю ширину, більше фото */
+.product-order__row{flex-wrap:nowrap}
+.product-order__block--buy{flex:1;margin:0}
+.product-order .btn.__special{width:100%;height:56px;font-size:18px;font-weight:700;border-radius:4px}
+.product-order .btn.__special .btn-content{width:100%;text-align:center}
+.product-price__item{font-weight:700}
+.gallery__photos::before{padding-bottom:112%}
+.modification__button{height:44px;line-height:42px;min-width:48px;font-size:16px;text-align:center}
+.product-header__availability,.presence-status{color:#3d6440!important}
+/* фото на телефоні більше, але вибір розміру ще видно над кнопкою */
+.gallery__carousel{padding-bottom:84%}
+
+/* телефон: ціна й «Купити» завжди внизу екрана */
+.product-card--main{position:fixed;z-index:300;left:0;right:0;bottom:0;margin:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px 0 var(--impact-grey)}
+.product-card--main .product-card__body{display:flex;align-items:center;gap:16px}
+.product-card--main .product-card__presence{display:none}
+.product-card--main .product-card__price{font-size:20px;font-weight:700;white-space:nowrap}
+.product-card--main .product-card__order-box{flex:1;margin:0}
+.product-card--main .btn--primary{height:52px;font-weight:700;border-radius:4px}
+body:has(.product-card--main) .footer{padding-bottom:76px}
+
+/* дрібне: посилання без бірюзи, артикул в один рядок, розпродаж на головній у чотири колонки */
+.text a,.text a *,.frontInfo a,.frontInfo a *,.about a,.about a *{color:var(--impact-black)!important}
+.product-header__code{white-space:nowrap}
+.promo .catalog-carousel__item{width:25%}
+
+/* меню: без дрібних фото, спільні відступи */
+.productsMenu-submenu-image,.productsMenu-submenuArrow,.main-nav--catalog-with-icon .main-nav__icon:has(img){display:none!important}
+.productsMenu-submenu.__smallIcons .productsMenu-list{padding-left:0}
+.productsMenu-submenu.__smallIcons .productsMenu-submenu-a{min-height:0}
+.main-nav__item--basic .main-nav__icon{display:none}
+.menu .social__icon{filter:brightness(0)}
+
+/* --- кольори й шапка --- */
+.ribbon-banner__container{background:var(--impact-black)!important}
+.ribbon-banner__text{color:var(--impact-white)!important;font-weight:500}
+.header{background:#fff}
+.header:not(:has(.header__container)){box-shadow:0 1px 0 var(--impact-bg)}
+.products-menu__title-link{font-weight:600}
+.main-h,.heading--xl{font-weight:600;letter-spacing:-.01em}
+.main-h{font-size:32px}
+.catalogTabs-nav-i.__active::before{background:var(--impact-black);border-radius:4px}
+.catalogCard-title{font-size:15px;line-height:1.35}
+.btn.__special,.btn--primary{background:var(--impact-black)!important;color:#fff!important}
+.btn.__special:hover{background:#3a3c40!important}
+.product-title{font-size:26px;font-weight:700;line-height:1.2}
+.product-card--main{background:#fff}
+.frontInfo,.about{background:var(--impact-white)}
+.footer,.footer__base{background:var(--impact-bg)}
+.footer,.footer .link,.footer__link,.footer a{color:#4c5054}
+
+.productSticker-item.__discount,.product-sticker__item--discount{background:var(--impact-white)!important}
+
+/* меню */
+.products-menu__container{gap:0 26px}
+.products-menu__title-link:hover,.products-menu__item.__hover .products-menu__title-link{color:var(--impact-black);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.productsMenu-submenu{border:0;border-radius:4px;box-shadow:0 12px 32px #1c1d1f26}
+.productsMenu-submenu-w{padding:28px 28px 8px}
+.productsMenu-submenu-t{font-size:18px;font-weight:700}
+.productsMenu-list{font-size:15px}
+.productsMenu-list-i a:hover,.productsMenu-submenu-a:hover{text-decoration:underline;text-underline-offset:4px}
+.menu .main-nav--catalog-with-icon .main-nav__link{font-size:22px;font-weight:600;padding-left:20px}
+.menu .main-nav__link{font-size:16px}
+.menu .menu__section:not(.menu__section--catalog) .main-nav__link{color:#4c5054}
