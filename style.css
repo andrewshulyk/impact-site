@@ -12,7 +12,7 @@
   --impact-white:#F8F9F9;
   --impact-grey:#BCC2C7;
   --impact-bg:#E6E8EA;
-  --impact-style-version:3; /* позначка, що файл підключено */
+  --impact-style-version:4; /* позначка, що файл підключено */
 }
 
 /* Правила дизайну додаємо нижче, лише затверджені Андрієм. */
@@ -113,3 +113,6 @@ body:has(.product-card--main) .footer{padding-bottom:76px}
 .ribbon-banner__text{color:#fff!important;font-size:0!important;text-align:center}
 .ribbon-banner__text::before{content:"Друзі, перед святами в нас багато роботи. Шиємо кожне замовлення під вас, зараз це 6–7 робочих днів. Дякуємо, що чекаєте 🤍";display:block;font-size:17px;line-height:1.35;font-weight:600;text-wrap:balance}
 @media(max-width:700px){.ribbon-banner__text::before{font-size:15px}}
+
+/* кружечок із кількістю на кошику: у колір смуги вгорі (компʼютер і телефон) */
+.basket__items,.header__count-badge.j-mini-cart-quantity{background:#a62c37!important;color:#fff!important}
